@@ -1,5 +1,7 @@
 # Oura Ring MCP Server
 
+[![smithery badge](https://smithery.ai/badge/@SauravPahadia/oura-mcp)](https://smithery.ai/server/@SauravPahadia/oura-mcp)
+
 A Model Context Protocol (MCP) server for accessing your Oura Ring health data including sleep, activity, readiness, heart rate, and workout information.
 
 Built with [Smithery SDK](https://smithery.ai/docs)
